@@ -1,0 +1,2 @@
+[trytond.modules]
+Inventory = trytond.modules.Inventory
